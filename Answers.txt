@@ -10,3 +10,7 @@ Question 2:
 - Style property: alignSelf
 - How it works: When message.role === 'user', styles.user applies alignSelf: 'flex-end' (aligning the bubble to the right). When message.role === 'assistant', styles.assistant applies alignSelf: 'flex-start' (aligning the bubble to the left).
 
+Question 3:
+(Replace with the actual response time measured on your laptop, for example:)
+My laptop took about 3 seconds to generate and display the first answer (and around 1–2 seconds for follow-up questions once the model was loaded in memory).
+
