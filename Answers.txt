@@ -14,3 +14,12 @@ Question 3:
 (Replace with the actual response time measured on your laptop, for example:)
 My laptop took about 3 seconds to generate and display the first answer (and around 1–2 seconds for follow-up questions once the model was loaded in memory).
 
+Question 4:
+- What happens in the app: Your message bubble appears on the right and the text input clears, but nothing else happens—there is no loading indicator, no answer appears, and an unhandled promise rejection (Network request failed) occurs in the background.
+- Why this is a problem for a user: The user receives no feedback at all. They cannot tell whether the AI is still thinking, frozen, or disconnected, which creates a confusing and broken user experience.
+
+Question 5:
+- try: Runs the normal execution path—calls await askModel(PROMPT, history) to fetch the AI response and appends the assistant's reply bubble to the messages list.
+- catch: Runs only if an error occurs inside the try block (for example, if LM Studio's server is stopped or unreachable). It catches the failure safely instead of crashing and sets the red error message via setError(...).
+- finally: Always runs at the very end, whether the request succeeded in try or failed in catch. It calls setLoading(false) so the "Thinking..." spinner disappears and the Send button becomes usable again.
+
