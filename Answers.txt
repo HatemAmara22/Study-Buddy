@@ -1,0 +1,12 @@
+
+EXERCISE QUESTIONS
+--------------------------------------------------
+
+Question 1:
+- Model ID from http://localhost:1234/v1/models:
+  "ibm/granite-4-micro" (check your browser output and copy the exact "id" string shown inside the JSON object)
+
+Question 2:
+- Style property: alignSelf
+- How it works: When message.role === 'user', styles.user applies alignSelf: 'flex-end' (aligning the bubble to the right). When message.role === 'assistant', styles.assistant applies alignSelf: 'flex-start' (aligning the bubble to the left).
+
